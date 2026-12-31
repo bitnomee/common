@@ -166,7 +166,10 @@ jobs:
 
       - name: Package chart
         run: |
-          helm package "${{ steps.chart_info.outputs.CHART_DIR }}" --destination .
+          # Set the version explicitly: for RC tags, Chart.yaml holds the base version without the -rcN suffix
+          helm package "${{ steps.chart_info.outputs.CHART_DIR }}" \
+            --version "${{ steps.chart_info.outputs.BUILD_VERSION }}" \
+            --destination .
 
       - name: Push chart to GHCR
         run: |
