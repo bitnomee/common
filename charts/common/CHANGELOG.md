@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.31.6 (2026-12-31)
+
+* Fix the `home` URL in `Chart.yaml`
+* Update the release workflow for Helm 4 and newer GitHub Actions versions
+
 ## 2.31.4 (2025-08-12)
 
 * [bitnami/common] feat: adapt common.errors.insecureImages for BSI ([#35751](https://github.com/bitnami/charts/pull/35751))
